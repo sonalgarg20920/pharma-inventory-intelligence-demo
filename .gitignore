@@ -1,0 +1,33 @@
+# Secrets
+.streamlit/secrets.toml
+client_secret*.json
+token.json
+credentials*.json
+*.pem
+*.key
+
+# Local data - ignore by default
+data/*
+!data/sales/
+!data/sample/
+
+# Allow ONLY synthetic demo datasets
+data/sales/*
+!data/sales/synthetic_sales_demo.csv
+
+data/sample/*
+!data/sample/synthetic_inventory_demo.xlsx
+!data/sample/synthetic_payment_report_demo.xlsx
+
+# Outputs
+output/
+
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+.vscode/
